@@ -8,3 +8,13 @@ mês folha e receita apuradas contra os valores a informar, nomeia o
 mês divergente, calcula o fator R com regra declarada e organiza o
 envio em checklist com responsável. Desktop local, dados só no
 aparelho, conferência com ressalva do contador e sem transmissão.
+
+## Produto, persona e métricas (ESP-01)
+
+Jobs-to-be-done (JTBD): Quando o prazo do PGDAS-D aperta, quero conferir mês a mês folha e receita contra o que será informado, para enviar sem divergência escondida.
+
+Métrica North Star: Conferências de 12 meses concluídas com checklist de envio completo, medidas localmente.
+
+Métrica de guarda: Nenhum mês divergente passa sem nome e nenhum dado sai do aparelho.
+
+Critério de aceite: fluxo principal funciona como documentado, com estados de erro claros, acessível por teclado com foco visível e movimento reduzido, e regressão coberta por teste automatizado no CI.
