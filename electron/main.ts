@@ -3,7 +3,7 @@
 // na pasta de dados do usuário, escrita atômica 0600, validado com Zod
 // no main (D2: nunca se confia no renderer). Nenhuma requisição de rede:
 // folha e receita não saem da máquina.
-import { app, BrowserWindow, ipcMain, session, shell } from 'electron';
+import { app, BrowserWindow, crashReporter, ipcMain, session, shell } from 'electron';
 import { closeSync, constants, copyFileSync, fstatSync, fsyncSync, mkdirSync, openSync, readFileSync, renameSync, writeSync } from 'node:fs';
 import { randomUUID } from 'node:crypto';
 import { join } from 'node:path';
@@ -68,6 +68,21 @@ function criarJanela(): void {
   });
   void janela.loadFile(join(__dirname, '..', '..', 'dist', 'index.html'));
 }
+
+// Instância única (ESP-08): segunda abertura foca a janela existente,
+// nunca dois processos escrevendo no mesmo estado.
+if (!app.requestSingleInstanceLock()) {
+  app.quit();
+} else {
+  app.on('second-instance', () => {
+    const janela = BrowserWindow.getAllWindows()[0];
+    if (janela) { if (janela.isMinimized()) janela.restore(); janela.focus(); }
+  });
+}
+
+// Relatório de falha local (ESP-08/A128): minidump só no disco do
+// usuário, upload desligado. Envio futuro só com opt-in explícito.
+crashReporter.start({ uploadToServer: false });
 
 app.whenReady().then(() => {
   session.defaultSession.webRequest.onHeadersReceived((detalhes, callback) => {
