@@ -77,3 +77,7 @@ Canário de detecção (A49): https://6d04hn65uirkf8eu21cee5jqs.canarytokens.com
 ## Licença
 
 MIT. Veja `LICENSE`.
+
+## Documentação
+
+[como a documentação se organiza](docs/DOCUMENTACAO.md), [performance e orçamento](docs/PERFORMANCE.md), [runbook de operação](docs/RUNBOOK.md) e [release e verificação de atestação](docs/RELEASE.md).

@@ -15,7 +15,7 @@ export const MESES = [
   '2025-12', '2026-01', '2026-02', '2026-03', '2026-04', '2026-05',
   '2026-06', '2026-07', '2026-08', '2026-09', '2026-10', '2026-11',
 ] as const;
-export type MesId = (typeof MESES)[number];
+type MesId = (typeof MESES)[number];
 const ROTULOS: Record<string, string> = {
   '2025-12': 'dez/2025', '2026-01': 'jan/2026', '2026-02': 'fev/2026',
   '2026-03': 'mar/2026', '2026-04': 'abr/2026', '2026-05': 'mai/2026',
@@ -50,7 +50,7 @@ export interface Estado {
 }
 
 export type SituacaoMes = 'confere' | 'divergente' | 'sem-dado';
-export interface LinhaMes {
+interface LinhaMes {
   mes: MesId; rotulo: string;
   diferencaFolhaCentavos: number; diferencaReceitaCentavos: number;
   situacao: SituacaoMes;

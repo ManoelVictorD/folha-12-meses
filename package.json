@@ -51,6 +51,7 @@
     "fast-check": "4.3.0",
     "globals": "16.5.0",
     "jsdom": "27.4.0",
+    "knip": "6.57.0",
     "playwright-core": "1.66.0",
     "pngjs": "7.0.0",
     "typescript": "5.9.3",
@@ -89,7 +90,9 @@
     "test:mutation": "stryker run",
     "test:ui-elevacao": "node scripts/elevacao-ui.mjs",
     "teclado-check": "node scripts/teclado-check.mjs",
-    "format-check": "node scripts/format-check.mjs"
+    "format-check": "node scripts/format-check.mjs",
+    "knip": "knip",
+    "links": "node scripts/verificar-links.mjs"
   },
   "version": "1.0.0"
 }

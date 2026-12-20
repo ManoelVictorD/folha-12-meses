@@ -7,7 +7,7 @@ const centavos = z.number().int().min(0).max(LIMITES.valorCentavos);
 const bp = z.number().int().min(0).max(LIMITES.bp);
 const dataIso = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
 
-export const mesSchema = z.object({
+const mesSchema = z.object({
   mes: z.enum(MESES),
   folhaApuradaCentavos: centavos,
   folhaInformarCentavos: centavos,
@@ -16,7 +16,7 @@ export const mesSchema = z.object({
   fonte: z.enum(['esocial', 'folha', 'manual', 'pendente']),
 });
 
-export const parametrosSchema = z.object({
+const parametrosSchema = z.object({
   toleranciaCentavos: centavos,
   fatorRMinimoBp: bp,
   sujeitoFatorR: z.boolean(),
@@ -24,7 +24,7 @@ export const parametrosSchema = z.object({
   atualizadoEm: dataIso, validade: dataIso,
 });
 
-export const itemChecklistSchema = z.object({
+const itemChecklistSchema = z.object({
   id: z.string().trim().min(1).max(60),
   descricao: z.string().trim().max(300),
   responsavel: z.string().trim().max(80),
