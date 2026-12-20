@@ -1,0 +1,27 @@
+# Especialistas por disciplina: folha-12-meses (ESP-01 a ESP-21)
+
+Parecer de nascimento em 20/12/2026, um especialista por disciplina, com evidência no repositório. Numeração conferida contra o ROSTER oficial em 20/12/2026, na passada ESP-01 a ESP-07: cada código abaixo é o departamento do ROSTER, sem disciplina inventada. N/A só por superfície inexistente, com o motivo na linha.
+
+| Código | Disciplina | Veredito | Evidência |
+|---|---|---|---|
+| ESP-01 | Produto/requisitos | PASSA | dor, regra por regime e ressalva contábil no README, em `docs/PRODUTO.md` e na interface, fonte e validade conferidas com frescor executável |
+| ESP-02 | Arquitetura de software | PASSA | núcleo local puro em `src/lib`, decisão em `docs/architecture.md` e `docs/adr/0001-registro-de-decisoes.md`, quarentena de estado |
+| ESP-03 | UX/UI/design system | PASSA | identidade de caderno pautado com tokens em `docs/DESIGN.md`, estados completos, QA visual nos três viewports |
+| ESP-04 | Front-end | PASSA | React tipado, sem HTML interno, CSP restritiva, console silencioso, UI até 500 linhas |
+| ESP-05 | Back-end/API | N/A | sem servidor por desenho: superfície inexistente, núcleo local puro e zero rede |
+| ESP-06 | Dados/BI | PASSA | centavos inteiros, pontos-base, dicionário em `docs/DICIONARIO-DE-DADOS.md` e frescor da regra fiscal |
+| ESP-07 | Mobile/PWA | PASSA | demo web responsiva em tablet e celular sem overflow, safe-area e alvo de toque conferidos; app nativo e PWA instalável N/A em `docs/MOBILE.md`, produto principal é o desktop local |
+| ESP-08 | Desktop | PASSA | Electron com isolamento, preload mínimo, estado 0600 atômico, molde em `docs/DESKTOP.md` |
+| ESP-09 | IoT/embarcados | N/A | sem firmware nem hardware: superfície inexistente |
+| ESP-10 | Cloud/DevOps/SRE | PASSA | workflows por SHA com actions.lock, permissões mínimas, timeout, SLO em `docs/SLO.md` e rollback em `docs/ROLLBACK.md` |
+| ESP-11 | Segurança ofensiva | PASSA | fuzz e testes adversariais na suite, canário A49, `docs/TESTE-ADVERSARIO.md` |
+| ESP-12 | Segurança defensiva/AppSec | PASSA | CSP, Zod, parse estrito, frame-buster, ZAP com fail_action e regras documentadas, scanners no CI |
+| ESP-13 | Privacidade/LGPD/governança de IA Aplicada | PASSA | zero rede, cofre local, minimização e `PRIVACY.md` |
+| ESP-14 | QA/testes | PASSA | unidade, componente, fuzz, mutação, visual e axe, matriz em `docs/MATRIZ-TESTES.md` |
+| ESP-15 | Performance | PASSA | budget medido e ratchet executável no CI |
+| ESP-16 | Acessibilidade | PASSA | axe, skip link com âncora para o conteúdo, foco visível, contraste, reduced-motion e teclado em `scripts/teclado-check.mjs` |
+| ESP-17 | Código limpo/higiene | PASSA | lint, typecheck, format-check e pt-BR direto com termo explicado na tela |
+| ESP-18 | Documentação/DX | PASSA | README com screenshot, threat model, matriz, ADR e arsenal |
+| ESP-19 | Release/supply chain | PASSA | lockfile, SBOM, Dependabot com cooldown, Socket e release fechada em `.github/workflows/release.yml` |
+| ESP-20 | Observabilidade/incidente | PASSA | uptime da demo, console silencioso, SLO e resposta a incidente documentada com canal privado |
+| ESP-21 | Dados/ML/IA Aplicada | N/A | sem modelo nem ML real: superfície inexistente |
