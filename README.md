@@ -5,7 +5,7 @@
 Conferência local dos 12 meses do PGDAS-D: folha de salários e receita
 bruta de dez/2025 a nov/2026 contra os valores a informar ou
 complementar, com o mês divergente apontado antes do envio.
-Aplicativo desktop 100% local, gratuito e em pt-BR, com demo web do
+Aplicativo desktop local, gratuito e em pt-BR, com demo web do
 mesmo núcleo: nenhum dado sai da máquina.
 
 Demo: https://manoelvictord.github.io/folha-12-meses/
@@ -66,8 +66,9 @@ demo construída (console silencioso, zero rede externa).
 
 ## Segurança e privacidade
 
-Sem servidor, conta, telemetria ou rede no app (CSP
-`connect-src 'none'`). Estado local validado com Zod no processo
+Sem servidor, conta ou telemetria. A única rede do app empacotado
+é a checagem de atualização nas Releases do GitHub, sem dado do
+estado (CSP `connect-src 'none'` no renderer). Estado local validado com Zod no processo
 principal do Electron, escrita atômica 0600 e cofre AES-GCM na demo
 web. Modelo de ameaças em `THREAT-MODEL.md`, privacidade em
 `PRIVACY.md`, resposta a incidente em `docs/INCIDENT-RESPONSE.md`.
