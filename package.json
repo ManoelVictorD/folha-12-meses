@@ -141,6 +141,7 @@
     "knip": "knip",
     "links": "node scripts/verificar-links.mjs",
     "lint": "eslint .",
+    "design-lint": "node scripts/design-lint.mjs",
     "preview": "vite preview",
     "start": "electron .",
     "teclado-check": "node scripts/teclado-check.mjs",
