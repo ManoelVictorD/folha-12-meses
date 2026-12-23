@@ -158,3 +158,7 @@ keyless verificada, SBOM por SO e proveniência, macOS com
 assinatura ad-hoc. O que resta é só o impossível sem pagar,
 nomeado com fonte em `docs/DESKTOP.md`: Authenticode e
 notarização. Sem prazo escondido e sem PARCIAL disfarçado.
+
+## ESP-20 Observabilidade e incidente: correção pós-re-auditoria de 2026-12-23
+
+- Veredito ESP-20: PASSA nesta correção. A re-auditoria da passada de 2026-12-23 16:30 reprovou `docs/RUNBOOK.md` por similaridade de molde com runbooks de outros repositórios. O documento foi reescrito específico deste serviço: runbook reescrito sobre a conferência dos doze meses do PGDAS-D e o mês divergente apontado antes do envio. Temas de subida, saúde, diagnóstico, rollback e escalação presentes, com comandos reais do repositório.
