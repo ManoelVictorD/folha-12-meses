@@ -210,3 +210,45 @@ tr.divergente td { color: var(--margem); font-weight: 600; }
 .linha-divergencia strong { color: var(--vinho); font-family: var(--fonte-numero); }
 fieldset { min-width: 0; }
 label, legend, .cartao h2, .barra-linha > span { overflow-wrap: anywhere; }
+
+/* Cores forcadas (ESP-16, 2026-12-23): veredito negativo ou positivo, aviso vencido e barras da folha nao dependem so da cor.
+   A paleta autoral sai e entram cores do sistema; estado e foco
+   nunca dependem so de cor ou sombra, e o ajuste de cor forcada
+   nunca e desligado. */
+@media (forced-colors: active) {
+  body { background: Canvas; color: CanvasText; }
+  a { color: LinkText; text-decoration: underline; }
+  button, [role="button"] { background: ButtonFace; color: ButtonText;
+    border: 1px solid ButtonText; box-shadow: none; }
+  button:disabled, [aria-disabled="true"] { color: GrayText;
+    border-color: GrayText; }
+  input, select, textarea { background: Field; color: FieldText;
+    border: 1px solid ButtonText; }
+  input[type="checkbox"], input[type="radio"], input[type="range"] {
+    accent-color: Highlight; }
+  :focus-visible { outline: 3px solid Highlight; outline-offset: 2px; }
+  [aria-selected="true"], [aria-pressed="true"], [aria-current] {
+    outline: 2px solid Highlight; outline-offset: 1px; }
+  .skip-link { background: Canvas; color: LinkText;
+    border: 2px solid Highlight; }
+  ::selection { background: Highlight; color: HighlightText; }
+  mark { background: Highlight; color: HighlightText; }
+  .veredito { background: Canvas; color: CanvasText;
+    border: 1px solid CanvasText; box-shadow: none; }
+  .veredito.negativo { border: 2px solid Highlight; }
+  .veredito.positivo { border: 1px solid CanvasText; }
+  .veredito .rotulo { text-decoration: underline; }
+  .aviso.vencido { border: 2px dashed Highlight;
+    text-decoration: underline; }
+  .erro { border: 2px solid Highlight; text-decoration: underline; }
+  .sucesso { border: 1px solid CanvasText; }
+  .vazio { border: 1px dashed CanvasText; }
+  .barra-trilho { background: Canvas; border: 1px solid CanvasText; }
+  .barra.folha { background: Highlight; }
+  .barra.receita { background: CanvasText; }
+  .barra.outra { background: GrayText; }
+  .medidor .marcador { background: Highlight;
+    border: 1px solid CanvasText; }
+  .kpi, .cartao { border: 1px solid CanvasText; box-shadow: none; }
+  table, th, td { border-color: CanvasText; }
+}
