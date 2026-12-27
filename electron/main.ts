@@ -4,7 +4,7 @@
 // no main (D2: nunca se confia no renderer). Nenhuma requisição de rede:
 // folha e receita não saem da máquina.
 import { app, BrowserWindow, crashReporter, ipcMain, session, shell } from 'electron';
-import { closeSync, constants, copyFileSync, fstatSync, fsyncSync, mkdirSync, openSync, readFileSync, renameSync, writeSync } from 'node:fs';
+import { closeSync, constants, copyFileSync, fstatSync, fsyncSync, mkdirSync, openSync, readFileSync, renameSync, writeFileSync, writeSync } from 'node:fs';
 import { randomUUID } from 'node:crypto';
 import { join } from 'node:path';
 import { autoUpdater } from 'electron-updater';
