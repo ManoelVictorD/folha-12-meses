@@ -13,3 +13,15 @@ janela longa de 24 h com janela curta de 1 h é incidente; 3 ou mais
 em 72 h com 6 h é correção priorizada; 1 ou mais em 30 dias com 72 h
 revisa o orçamento. Cálculo executável em `scripts/taxa-de-queima.mjs` e regra completa
 em `docs/RUNBOOK.md`.
+
+## Limitação adaptativa no cliente (ESP-10, A183), 2026-12-27
+
+Quem chama serviço com cota aqui é só o verificador de versão nova
+das Releases do GitHub, ao abrir o aplicativo empacotado. A regra
+declarada: janela de 6 horas, fator 2, contadores guardados em
+`freio-atualizacao.json` na pasta de dados, para a memória atravessar
+aberturas. Recusa repetida do serviço faz a abertura seguinte nem
+tentar a rede. Os 12 meses, o fator R e o checklist não participam:
+conferir folha nunca esperou atualização e continua sem esperar.
+Código: `src/lib/freioAtualizacaoPgdas.ts`, ligado em
+`electron/main.ts` antes de `checkForUpdatesAndNotify`.

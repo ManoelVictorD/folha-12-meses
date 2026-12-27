@@ -18,3 +18,7 @@
   A requisição leva o endereço IP e a versão do app ao GitHub, sem
   nenhum dado do estado local, que nunca sai da máquina. A demo web
   não faz essa consulta.
+
+## Programa de governança em privacidade (LGPD, art. 50), 2026-12-27
+
+Quem usa digita ou importa folha e receita dos 12 meses, parâmetros do fator R e checklist de envio; tudo fica no arquivo de estado local com escrita atômica, e a demonstração web guarda no navegador. Boas práticas do programa: minimização por campo, nenhum CPF de empregado é necessário para conferir mês divergente, relatório imprimível só por ação de quem confere e checagem de atualização sem levar valor algum ao GitHub. Risco avaliado: receita e folha revelam o tamanho da empresa; salvaguardas são cofre local, permissão restrita do arquivo, backup de estado ilegível sem sobrescrever e ausência de telemetria. Incidente: se o arquivo de estado vazar, a resposta é revogar acessos à máquina, trocar senhas do PGDAS-D por cautela e registrar pelo `SECURITY.md`; o produto não tem servidor para vazar. Efetividade: testes de cofre e IPC no CI, zero requisição externa na demo e revisão desta seção a cada rotação.

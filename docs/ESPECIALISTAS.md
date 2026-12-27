@@ -162,3 +162,16 @@ notarização. Sem prazo escondido e sem PARCIAL disfarçado.
 ## ESP-20 Observabilidade e incidente: correção pós-re-auditoria de 2026-12-23
 
 - Veredito ESP-20: PASSA nesta correção. A re-auditoria da passada de 2026-12-23 16:30 reprovou `docs/RUNBOOK.md` por similaridade de molde com runbooks de outros repositórios. O documento foi reescrito específico deste serviço: runbook reescrito sobre a conferência dos doze meses do PGDAS-D e o mês divergente apontado antes do envio. Temas de subida, saúde, diagnóstico, rollback e escalação presentes, com comandos reais do repositório.
+
+## Passada ESP-08 a ESP-14 em 2026-12-27 (baseline A183)
+
+Vereditos amarrados ao HEAD base `f8e214eb6fe76340ab341394c04fb4a4a416da1c` e aplicados no commit
+desta passada, um dono por repositório, sem exceção escondida.
+
+- ESP-08 desktop: PASSA. O Electron entregue já nasce com `runAsNode: false` no empacotamento e o fuse wire é provado no binário por `scripts/verificar-fuses.mjs`; nesta passada uma trava de teste guarda a configuração, para `ELECTRON_RUN_AS_NODE` seguir ignorado no binário da conferência dos 12 meses.
+- ESP-09 IoT: N/A nomeado. Não há firmware, sensor nem aparelho; folha e receita são digitadas ou importadas em arquivo local.
+- ESP-10 cloud e SRE: PASSA. A única chamada de rede, a checagem de atualização nas Releases do GitHub, ganhou freio adaptativo persistido entre aberturas (`src/lib/freioAtualizacaoPgdas.ts`, janela de 6 horas, fator 2), ligado no processo principal antes de `checkForUpdatesAndNotify`.
+- ESP-11 ofensiva: N/A nomeado. Nenhum WebSocket em código ou dependência; a conversa interna é IPC validado entre renderer e processo principal, e a demo web é estática.
+- ESP-12 defensiva: PASSA. Tipos de teste escolhidos antes da entrega para o que revisão não pega: partição do veredito do mês, freio de atualização e trava do fuse, executados no CI com cobertura, mutação, lint e build desktop; nenhum achado aberto nesta passada.
+- ESP-13 privacidade: PASSA. Programa do art. 50 no `PRIVACY.md` sobre o fluxo real: empresa, 12 meses, parâmetros e checklist no arquivo local do usuário, sem envio ao PGDAS-D por este produto.
+- ESP-14 QA: PASSA. `src/lib/__tests__/particao-equivalencia-esp14.test.ts` exerce 6 de 6 partições de `situacaoMes`, incluindo tolerância negativa como partição inválida.

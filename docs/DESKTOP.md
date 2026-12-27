@@ -79,3 +79,7 @@ pago está nomeado no fim, com a fonte, sem fingimento.
   https://developer.apple.com/programs/enroll/ ), para emitir o
   certificado Developer ID e notarizar. Sem isso não há
   notarização; vale a assinatura ad-hoc descrita acima.
+
+## Fuse RunAsNode (ESP-08, A183), 2026-12-27
+
+O empacotamento declara `runAsNode: false` em `build.electronFuses`, então a variável `ELECTRON_RUN_AS_NODE` é ignorada pelo binário entregue e ele não vira interpretador Node genérico na máquina de quem confere a folha. A prova continua sendo o fuse wire lido do executável empacotado por `scripts/verificar-fuses.mjs` no CI dos três sistemas; a trava nova em `src/lib/__tests__/particao-equivalencia-esp14.test.ts` reprova se a configuração ou o esperado do verificador mudarem sem revisão.
