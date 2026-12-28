@@ -175,3 +175,23 @@ desta passada, um dono por repositório, sem exceção escondida.
 - ESP-12 defensiva: PASSA. Tipos de teste escolhidos antes da entrega para o que revisão não pega: partição do veredito do mês, freio de atualização e trava do fuse, executados no CI com cobertura, mutação, lint e build desktop; nenhum achado aberto nesta passada.
 - ESP-13 privacidade: PASSA. Programa do art. 50 no `PRIVACY.md` sobre o fluxo real: empresa, 12 meses, parâmetros e checklist no arquivo local do usuário, sem envio ao PGDAS-D por este produto.
 - ESP-14 QA: PASSA. `src/lib/__tests__/particao-equivalencia-esp14.test.ts` exerce 6 de 6 partições de `situacaoMes`, incluindo tolerância negativa como partição inválida.
+
+## ESP-15 a ESP-21, 2026-12-28
+
+- ESP-15 imagem responsiva: N/A nomeado. A interface nao mostra foto
+  nem ilustracao raster de conteudo; graficos e tabelas sao desenho e
+  texto, e o raster existente e icone do aplicativo.
+- ESP-16 titulo de pagina: PASSA. Titulo descritivo unico no
+  index.html nomeando a conferencia dos 12 meses e o PGDAS-D, vista
+  unica sem troca de assunto por rota.
+- ESP-17 excecao capturada: PASSA. Varredura executada; a captura do
+  console-check que tenta os binarios do sistema justifica no lugar
+  por que a ausencia de cache nao e falha.
+- ESP-18 variavel de ambiente: PASSA. .env.example novo com
+  navegadores de QA, CI e duracao do soak, sem valor real.
+- ESP-19 revisao de dependencia: PASSA conferido no ci.yml, pull
+  request, SHA completo e fail-on-severity high.
+- ESP-20 alerta acionavel: PASSA. Criterio no docs/SLO.md amarrado a
+  divergencia que muda o PGDAS-D antes da transmissao.
+- ESP-21 esquema de dados de modelo: N/A nomeado. Sem treino nem
+  inferencia; fator R e situacao do mes sao formula e regra fiscal.

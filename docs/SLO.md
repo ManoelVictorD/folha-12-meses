@@ -25,3 +25,14 @@ tentar a rede. Os 12 meses, o fator R e o checklist não participam:
 conferir folha nunca esperou atualização e continua sem esperar.
 Código: `src/lib/freioAtualizacaoPgdas.ts`, ligado em
 `electron/main.ts` antes de `checkForUpdatesAndNotify`.
+
+## Alerta que chama uma pessoa (ESP-20), 2026-12-28
+
+Quem fecha a folha so e chamado quando o erro muda o numero que vai
+para o PGDAS-D e ainda da tempo de corrigir antes da transmissao:
+mes com receita divergente da folha, fator R na fronteira de anexo ou
+checklist incompleto na vespera do vencimento. Divergencia antiga ja
+transmitida e diferenca dentro da tolerancia declarada ficam no
+relatorio do mes, sem interromper ninguem. O chamado nomeia o mes, o
+valor em disputa e a tela onde conferir, para a pessoa decidir com o
+dado na frente e nao com um susto generico.
